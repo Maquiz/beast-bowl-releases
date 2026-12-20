@@ -1,6 +1,6 @@
 # Beast Bowl • Windows playtest
 
-[**Download MaxPower Games for Windows x64**](https://github.com/Maquiz/beast-bowl-releases/releases/latest/download/MaxPowerGames-Windows-x64.zip)
+[**Download MaxPower Games for Windows x64**](https://github.com/Maquiz/maxpower-games-launcher-releases/releases/latest/download/MaxPowerGames-Windows-x64.zip)
 
 1. Extract the entire ZIP into its own folder. Keep the files together.
 2. Open **MaxPowerGames.exe**. The launcher uses the [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/).
@@ -8,11 +8,15 @@
 
 The launcher checks for a new game build when you open it. You can also choose **Downloads → Check for updates**. Close Beast Bowl, choose **Update** and confirm. Each update downloads the full game. The launcher verifies it before switching builds.
 
-No GitHub account is required. This Windows playtest is unsigned and Windows may display a publisher warning. Use the download link above. The manifest and binary parts under Releases are for the launcher. The source archives contain only this download page.
+No GitHub account is required. Windows may display an unknown publisher warning because the executable does not have a Windows code-signing certificate. Use the download link above. The JSON manifests and game parts are for the launcher.
+
+## Launcher updates
+
+Open **Downloads** and look for the **MaxPower Games** version. If you don’t see one, close the old launcher, extract the ZIP above into a new folder and run the new copy once. Point any old shortcut at the new executable. Your installed game and online profile stay linked on the same Windows account.
+
+From then on, keep that folder and shortcut. The launcher downloads new versions in the background, verifies them and switches on the next launch. You can also choose **Restart now** when no game or installation is running. **Downloads → Check for updates** checks both the launcher and Beast Bowl.
 
 ## Friends and chat
-
-If your launcher has no **Friends** panel, download the ZIP above once and extract it into a new folder. Your existing game installation stays linked on this Windows account.
 
 1. Pick a player name in **Friends**. Use 3–20 letters, numbers or underscores. If prompted, ask your host for the invite code privately. Select **Create profile**.
 2. Give your friend your player name. One of you selects **Add friend**, enters the other’s name and chooses **Send request**.
